@@ -10,7 +10,6 @@ import {
 import { TbLambda } from "react-icons/tb";
 import Contact from './Contact';
 import './LandingPageStyles.css';
-import RecentScrobbles from '../components/RecentScrobbles';
 import { useLanguage } from '../contexts/LanguageContext';
 import { Helmet } from 'react-helmet-async';
 import { useMemo } from 'react';
@@ -105,9 +104,6 @@ const LandingPage = () => {
               </IconContext.Provider>
             </div>
           </header>
-          <section id="recent-scrobbles-section">
-            <RecentScrobbles />
-          </section>
           <div className="scroll-indicator" aria-hidden="true"></div>
         </div>
       </section>
